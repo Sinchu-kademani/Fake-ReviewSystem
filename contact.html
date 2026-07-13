@@ -1,0 +1,169 @@
+<!-- ================= CONTACT ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+}
+
+/* Contact Section */
+.contact{
+    padding:80px 10%;
+    color:#fff;
+}
+
+.contact h2{
+    text-align:center;
+    font-size:40px;
+    color:#00f7ff;
+    margin-bottom:50px;
+}
+
+.contact-container{
+    display:flex;
+    gap:40px;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.contact-info,
+.contact-form{
+    flex:1;
+    min-width:300px;
+    background:rgba(255,255,255,0.05);
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,247,255,0.2);
+}
+
+.contact-info h3{
+    color:#00f7ff;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.contact-info p{
+    margin-bottom:18px;
+    line-height:1.7;
+    color:#ddd;
+}
+
+.contact-info i{
+    color:#00f7ff;
+    margin-right:10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:#fff;
+    font-size:16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border:1px solid #00f7ff;
+    box-shadow:0 0 10px rgba(0,247,255,0.5);
+}
+
+.contact-form textarea{
+    resize:none;
+}
+
+.contact-form button{
+    padding:14px 35px;
+    background:#00f7ff;
+    color:#000;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:transparent;
+    color:#00f7ff;
+    border:2px solid #00f7ff;
+    box-shadow:0 0 15px #00f7ff;
+}
+
+@media(max-width:768px){
+    .contact-container{
+        flex-direction:column;
+    }
+
+    .contact h2{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Get In Touch</h3>
+
+            <p>
+                We'd love to hear from you.
+                Feel free to contact us for support,
+                suggestions or project information.
+            </p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Bengaluru, Karnataka, India</p>
+
+            <p><i class="fa-solid fa-phone"></i> +91 9876543210</p>
+
+            <p><i class="fa-solid fa-envelope"></i> reviewai@gmail.com</p>
+
+            <p><i class="fa-solid fa-globe"></i> www.reviewai.com</p>
+        </div>
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <input type="text" placeholder="Subject">
+
+            <textarea rows="6" placeholder="Write Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>

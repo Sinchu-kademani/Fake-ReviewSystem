@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Review Registration</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+background:linear-gradient(-45deg,#0f172a,#1e3a8a,#2563eb,#06b6d4);
+background-size:400% 400%;
+animation:bg 10s infinite;
+padding:40px;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+.container{
+
+max-width:1200px;
+margin:auto;
+
+display:grid;
+grid-template-columns:1fr 2fr;
+
+gap:30px;
+
+}
+
+/* LEFT PANEL */
+
+.left{
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+padding:30px;
+
+border-radius:20px;
+
+color:white;
+
+}
+
+.left h1{
+
+font-size:35px;
+
+margin-bottom:20px;
+
+}
+
+.left p{
+
+line-height:30px;
+
+margin-bottom:25px;
+
+}
+
+.status{
+
+background:rgba(255,255,255,.15);
+
+padding:20px;
+
+border-radius:15px;
+
+margin-top:20px;
+
+}
+
+.status h3{
+
+margin-bottom:15px;
+
+}
+
+.status p{
+
+margin:8px 0;
+
+}
+
+/* RIGHT PANEL */
+
+.right{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+}
+
+.right h2{
+
+text-align:center;
+
+color:#1e3a8a;
+
+margin-bottom:20px;
+
+}
+
+.progress{
+
+display:flex;
+
+justify-content:space-between;
+
+margin-bottom:30px;
+
+font-weight:bold;
+
+color:#2563eb;
+
+}
+
+form{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:18px;
+
+}
+
+input,
+select,
+textarea{
+
+padding:12px;
+
+border:2px solid #ddd;
+
+border-radius:10px;
+
+font-size:15px;
+
+width:100%;
+
+}
+
+textarea{
+
+grid-column:1/3;
+
+resize:none;
+
+height:120px;
+
+}
+
+.full{
+
+grid-column:1/3;
+
+}
+
+label{
+
+font-weight:600;
+
+color:#333;
+
+margin-bottom:5px;
+
+display:block;
+
+}
+
+button{
+
+grid-column:1/3;
+
+padding:16px;
+
+background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.03);
+
+}
+
+.footer-links{
+
+text-align:center;
+
+margin-top:20px;
+
+}
+
+.footer-links a{
+
+text-decoration:none;
+
+color:#2563eb;
+
+font-weight:bold;
+
+}
+
+@media(max-width:900px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+form{
+
+grid-template-columns:1fr;
+
+}
+
+textarea,
+button,
+.full{
+
+grid-column:1;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h1>🤖 AI Review Assistant</h1>
+
+<p>
+
+Welcome to the AI Fake Product Review Detection System.
+
+Complete your review details before our Artificial Intelligence analyzes whether the review is Genuine or Fake.
+
+</p>
+
+<div class="status">
+
+<h3>AI Status</h3>
+
+<p>🟢 AI Ready</p>
+
+<p>✅ Spam Detection</p>
+
+<p>✅ Sentiment Analysis</p>
+
+<p>✅ NLP Processing</p>
+
+<p>✅ Machine Learning Enabled</p>
+
+<p>🎯 Accuracy : 98%</p>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<h2>📝 Product Review Registration</h2>
+
+<div class="progress">
+
+<span>✔ Login</span>
+
+<span>📝 Register</span>
+
+<span>🤖 AI</span>
+
+<span>📊 Result</span>
+
+</div>
+
+<form action="detector.html" method="get">
+
+<div>
+
+<label>Full Name</label>
+
+<input type="text" required>
+
+</div>
+
+<div>
+
+<label>Age</label>
+
+<input type="number" required>
+
+</div>
+
+<div>
+
+<label>Gender</label>
+
+<select required>
+
+<option>Select</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Phone Number</label>
+
+<input type="tel" required>
+
+</div>
+
+<div>
+
+<label>Email</label>
+
+<input type="email" required>
+
+</div>
+
+<div>
+
+<label>Location</label>
+
+<input type="text" required>
+
+</div>
+
+<div>
+
+<label>Product Category</label>
+
+<select>
+
+<option>Electronics</option>
+
+<option>Fashion</option>
+
+<option>Home Appliances</option>
+
+<option>Beauty</option>
+
+<option>Books</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Product Name</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Brand</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Barcode Number</label>
+
+<input type="text">
+
+</div>
+
+<div>
+
+<label>Purchase Date</label>
+
+<input type="date">
+
+</div>
+
+<div>
+
+<label>Product Price</label>
+
+<input type="number">
+
+</div>
+
+<div class="full">
+
+<label>Upload Product Image</label>
+
+<input type="file">
+
+</div>
+
+<div class="full">
+
+<label>Rating</label>
+
+<select>
+
+<option>⭐ 1</option>
+
+<option>⭐⭐ 2</option>
+
+<option>⭐⭐⭐ 3</option>
+
+<option>⭐⭐⭐⭐ 4</option>
+
+<option selected>⭐⭐⭐⭐⭐ 5</option>
+
+</select>
+
+</div>
+
+<textarea placeholder="Write your product review here..." required></textarea>
+
+<button type="submit">
+🤖 Analyze My Review
+</button>
+
+</form>
+
+<div class="footer-links">
+
+<br>
+
+<a href="login.html">⬅ Back to Login</a>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>s

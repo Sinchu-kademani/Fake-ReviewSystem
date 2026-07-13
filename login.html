@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | AI Fake Review Detection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb,#06b6d4);
+
+    background-size:400% 400%;
+
+    animation:bg 10s infinite;
+
+}
+
+@keyframes bg{
+
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+
+}
+
+.container{
+
+    width:900px;
+
+    display:flex;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 40px rgba(0,0,0,.4);
+
+}
+
+.left{
+
+    width:50%;
+
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+.left h1{
+
+    font-size:38px;
+
+    margin-bottom:20px;
+
+}
+
+.left p{
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+.right{
+
+    width:50%;
+
+    background:white;
+
+    padding:50px;
+
+}
+
+.right h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#1e3a8a;
+
+    font-size:35px;
+
+}
+
+.input-box{
+
+    margin-bottom:20px;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:2px solid #ddd;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+.input-box input:focus{
+
+    border-color:#2563eb;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.03);
+
+}
+
+.links{
+
+    margin-top:20px;
+
+    text-align:center;
+
+}
+
+.links a{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+.links a:hover{
+
+    color:#06b6d4;
+
+}
+
+.home{
+
+    display:block;
+
+    margin-top:25px;
+
+    text-align:center;
+
+}
+
+.home a{
+
+    text-decoration:none;
+
+    color:#555;
+
+    font-weight:bold;
+
+}
+
+.home a:hover{
+
+    color:#2563eb;
+
+}
+
+@media(max-width:900px){
+
+.container{
+
+flex-direction:column;
+
+width:95%;
+
+}
+
+.left,.right{
+
+width:100%;
+
+}
+
+.left{
+
+padding:30px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h1>🤖 Welcome Back!</h1>
+
+<p>
+
+Login to access the AI Fake Product Review Detection System.
+
+Analyze product reviews, detect fake reviews, and make smarter shopping decisions.
+
+</p>
+
+</div>
+
+<div class="right">
+
+<h2>Login</h2>
+
+<form action="register.html" method="get">
+
+<div class="input-box">
+
+<input type="email" placeholder="Enter Email" required>
+
+</div>
+
+<div class="input-box">
+
+<input type="password" placeholder="Enter Password" required>
+
+</div>
+
+<button type="submit">Login</button>
+
+<div class="links">
+
+<p>
+
+Don't have an account?
+
+<a href="register.html">Register</a>
+
+</p>
+
+</div>
+
+<div class="home">
+
+<a href="index.html">⬅ Back to Home</a>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
